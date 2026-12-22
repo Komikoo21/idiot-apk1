@@ -1,0 +1,17 @@
+idiot-apk/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── app/
+│   ├── build.gradle
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       ├── java/com/example/idiot/
+│       │   ├── MainActivity.java
+│       │   ├── OverlayService.java
+│       │   └── BootReceiver.java
+│       └── res/raw/
+│           └── idiot.mp3
+├── build.gradle
+├── settings.gradle
+w└── gradle.propertiesl
